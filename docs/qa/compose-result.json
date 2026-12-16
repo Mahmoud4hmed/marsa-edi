@@ -1,0 +1,108 @@
+{
+  "browser": "156.0.8078.4",
+  "ref": "SH-072B17D7",
+  "before": [
+    "Average lead time\n70 hours\nBooking sent to clearance",
+    "Customs clearance time\n13 hours\nManifest to clearance",
+    "Document accuracy\n95.83 %\nAccurate originals 23 / 24"
+  ],
+  "after": [
+    "Average lead time\n60 hours\nBooking sent to clearance",
+    "Customs clearance time\n11.14 hours\nManifest to clearance",
+    "Document accuracy\n96.43 %\nAccurate originals 27 / 28"
+  ],
+  "times": [
+    {
+      "name": "generate",
+      "ms": 213
+    },
+    {
+      "name": "send",
+      "ms": 185
+    },
+    {
+      "name": "open carrier",
+      "ms": 318
+    },
+    {
+      "name": "decode IFTMBF",
+      "ms": 88
+    },
+    {
+      "name": "Confirm booking",
+      "ms": 147
+    },
+    {
+      "name": "open forwarder",
+      "ms": 188
+    },
+    {
+      "name": "decode IFTMBC",
+      "ms": 83
+    },
+    {
+      "name": "Send instructions",
+      "ms": 169
+    },
+    {
+      "name": "decode IFTMIN",
+      "ms": 84
+    },
+    {
+      "name": "Issue bill of lading",
+      "ms": 153
+    },
+    {
+      "name": "Send bill of lading",
+      "ms": 167
+    },
+    {
+      "name": "decode IFTMIN",
+      "ms": 83
+    },
+    {
+      "name": "Submit manifest",
+      "ms": 172
+    },
+    {
+      "name": "open customs",
+      "ms": 95
+    },
+    {
+      "name": "Record review",
+      "ms": 80
+    },
+    {
+      "name": "Record clearance",
+      "ms": 159
+    },
+    {
+      "name": "decode IFTSTA",
+      "ms": 71
+    }
+  ],
+  "propagation": [
+    {
+      "label": "carrier receives booking",
+      "ms": 1036
+    },
+    {
+      "label": "carrier receives instructions",
+      "ms": 535
+    },
+    {
+      "label": "carrier receives bill",
+      "ms": 1033
+    },
+    {
+      "label": "customs receives manifest",
+      "ms": 506
+    },
+    {
+      "label": "manager sees clearance",
+      "ms": 1009
+    }
+  ],
+  "max": 318,
+  "failures": []
+}

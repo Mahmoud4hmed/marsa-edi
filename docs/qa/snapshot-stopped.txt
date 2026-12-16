@@ -1,0 +1,10 @@
+14 objects imported automatically (use -v 2 for details).
+
+/app/data/db.sqlite3 False
+User 5 5439a838614e601b4b06a5e23d6bec4de8588c2eec61b4ec7b83af81febe408d
+Shipment 7 ca73e3ca54ad58902d01cad4caa2dbbe144a928a8679415dcc310d63e58051d0
+Event 65 5ac4f1cf81b343aeee4df5a9ae3a8eedb7acaead5bf908b6ace370ccd4fb9432
+Message 50 d871eccc7600e35e712100f4b4dd4428a6f6d5ad46cc810d23d5394269384e95
+valid EDI 50
+cleared 7
+{'lead': 60.00024765738095, 'customs': 11.142888033611111, 'accuracy': 96.42857142857143, 'documents': 28, 'accurate': 27}
